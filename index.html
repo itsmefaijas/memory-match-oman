@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memory Match Oman — a card memory game with Gulf pictures</title>
+<meta name="description" content="Flip the cards and find the pairs: camels, dhows, forts, date palms, turtles, kahwa and more from Oman and the Gulf. Four levels, a timer, stars and best scores. Free and offline.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Memory Match Oman</h1><p>Find the pairs · طابق الصور</p></header>
+<main>
+<section class="card">
+  <div class="row" style="justify-content:center"><label class="field">Level<select id="level"><option value="easy">Easy · 6 pairs</option><option value="medium">Medium · 8 pairs</option><option value="hard">Hard · 12 pairs</option><option value="expert">Expert · 18 pairs</option></select></label><label class="field"><span><input id="ar" type="checkbox"> Show Arabic names</span></label><button class="primary" id="new" type="button">New game</button></div>
+  <div class="hud"><span id="moves">Moves 0</span><span id="time">0:00</span><span id="best"></span></div>
+  <div id="board" aria-label="Cards"></div>
+  <p id="win" aria-live="polite"></p>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/memory-match-oman">Source on GitHub</a> · MIT · Pictures are your device's emoji.</footer>
+<script src="game.js"></script><script src="app.js"></script>
+</body></html>

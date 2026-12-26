@@ -1,0 +1,1 @@
+{ "name": "memory-match-oman", "version": "1.0.0", "private": true, "description": "Card memory game with Oman and Gulf themed emoji, levels and best scores", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }
